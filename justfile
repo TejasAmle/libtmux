@@ -15,7 +15,7 @@ default:
 # Run tests with pytest
 [group: 'test']
 test *args:
-    uv run py.test {{ args }}
+    uv run pytest {{ args }}
 
 # Run tests then start continuous testing with pytest-watcher
 [group: 'test']
@@ -122,7 +122,7 @@ format-markdown:
 # Run monkeytype to collect runtime types
 [group: 'typing']
 monkeytype-create:
-    uv run monkeytype run $(uv run which py.test)
+    uv run monkeytype run $(uv run which pytest)
 
 # Apply collected monkeytype annotations
 [group: 'typing']

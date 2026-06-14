@@ -27,7 +27,7 @@ Makefile commands prefixed with `watch_` will watch files and rerun.
 ## Tests
 
 ```console
-$ uv run py.test
+$ uv run pytest
 ```
 
 ### Helpers
